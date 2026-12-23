@@ -57,6 +57,33 @@ a:hover {
     padding: 0px !important;
 }
 
+.menu-toggle {
+    background: transparent;
+    border: 0;
+    color: white;
+    font-size: 24px;
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+@media screen and (max-width: 991.98px) {
+    #Navbar {
+        display: block;
+        top: auto;
+        bottom: 16px;
+        right: 16px;
+        margin-top: 0;
+        border-radius: 8px;
+        text-align: center;
+    }
+
+    #navbarNav .nav-item {
+        margin-bottom: 0;
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+}
+
 /*Intro */
 .intro {
     padding-top: 5%;
@@ -108,6 +135,7 @@ a:hover {
     height: 120px;
     border: 2px solid gray;
     margin-left: -35%;
+    object-fit: cover;
 }
 
 #DetalhesPerfil {

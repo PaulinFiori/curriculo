@@ -1,4 +1,15 @@
+function alternarMenu() {
+    var aberto = $("#navbarNav").toggleClass("show").hasClass("show");
+    $(".menu-toggle").attr("aria-expanded", aberto);
+}
+
+function fecharMenu() {
+    $("#navbarNav").removeClass("show");
+    $(".menu-toggle").attr("aria-expanded", false);
+}
+
 function irParaSecao(secao) {
+    fecharMenu();
     secao = "#" + secao;
 
     var target_offset = $(secao).offset();
@@ -11,6 +22,7 @@ function irParaSecao(secao) {
 }
 
 function irParaTopo() {
+    fecharMenu();
     $(".active").removeClass("active");
     $('html, body').animate({ scrollTop: 0 }, 500);
 }
